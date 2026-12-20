@@ -16,3 +16,7 @@
 
 # 依赖
 T-Graph
+
+## License
+
+New versions of the original project material are available under [AOL-Network-NA-1.0](LICENSE). Previously released versions retain their original terms.
